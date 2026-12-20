@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carte de Visite – Madame Tibetia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f0f0f0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 15px;
+    }
+
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 380px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+      position: relative;
+    }
+
+    /* Bande supérieure élégante */
+    .card-header {
+      height: 110px;
+      background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+      position: relative;
+    }
+
+    .card-header::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #c9a227, #e8d48b, #c9a227);
+    }
+
+    /* Photo de profil */
+    .avatar-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-top: -60px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #ffffff;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      background: #f5f5f5;
+    }
+
+    /* Contenu principal */
+    .card-body {
+      padding: 20px 32px 36px;
+      text-align: center;
+    }
+
+    .name {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      font-weight: 600;
+      color: #1a1a1a;
+      letter-spacing: -0.3px;
+      margin-bottom: 6px;
+    }
+
+    /* Nouveaux titres */
+    .title-primary {
+      font-size: 13px;
+      font-weight: 600;
+      color: #c9a227;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .title-secondary {
+      font-size: 12.5px;
+      font-weight: 400;
+      color: #666;
+      letter-spacing: 0.5px;
+      margin-bottom: 26px;
+    }
+
+    /* Ligne de séparation fine */
+    .divider {
+      width: 40px;
+      height: 1px;
+      background: #e0e0e0;
+      margin: 0 auto 26px;
+    }
+
+    /* Contacts */
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 11px 16px;
+      background: #fafafa;
+      border-radius: 10px;
+      text-decoration: none;
+      color: #333;
+      font-size: 13.5px;
+      font-weight: 400;
+      transition: all 0.25s ease;
+      border: 1px solid transparent;
+    }
+
+    .contact-item:hover {
+      background: #1a1a1a;
+      color: #ffffff;
+      border-color: #1a1a1a;
+      transform: translateY(-1px);
+    }
+
+    .contact-item .icon {
+      width: 18px;
+      height: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    /* Bouton principal */
+    .btn-contact {
+      display: inline-block;
+      width: 100%;
+      padding: 14px 24px;
+      background: #1a1a1a;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: all 0.25s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-contact:hover {
+      background: #c9a227;
+      color: #1a1a1a;
+      box-shadow: 0 8px 20px rgba(201, 162, 39, 0.25);
+    }
+
+    /* Petit détail en bas */
+    .footer-note {
+      margin-top: 22px;
+      font-size: 11px;
+      color: #999;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Header sombre élégant -->
+    <div class="card-header"></div>
+
+    <!-- Photo -->
+    <div class="avatar-wrapper">
+      <img src="photo.jpeg" alt="Madame Tibetia" class="avatar">
+    </div>
+
+    <!-- Corps de la carte -->
+    <div class="card-body">
+      <h1 class="name">Madame Tibetia</h1>
+      <p class="title-primary">Architecte d'image</p>
+      <p class="title-secondary">Coach certifié</p>
+
+      <div class="divider"></div>
+
+      <div class="contact-list">
+        <a href="tel:+22500000000" class="contact-item">
+          <span class="icon">📞</span>
+          <span>+225 00 00 00 00</span>
+        </a>
+        <a href="mailto:contact@exemple.com" class="contact-item">
+          <span class="icon">✉️</span>
+          <span>contact@exemple.com</span>
+        </a>
+        <a href="https://wa.me/22500000000" class="contact-item">
+          <span class="icon">💬</span>
+          <span>WhatsApp</span>
+        </a>
+        <a href="https://linkedin.com/in/votreprofil" class="contact-item">
+          <span class="icon">💼</span>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://www.madametibetia.com" class="contact-item">
+          <span class="icon">🌐</span>
+          <span>www.madametibetia.com</span>
+        </a>
+      </div>
+
+      <a href="https://wa.me/22500000000" class="btn-contact">
+        Me contacter
+      </a>
+
+      <p class="footer-note">Architecte d'image • Coach certifié</p>
+    </div>
+  </div>
+</body>
+</html>
